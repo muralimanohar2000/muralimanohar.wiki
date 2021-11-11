@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <title>Spin-off of "Project: Travel webpage"</title>
-        <img src="https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/cute/WaterBlock.png">
+        <img src="https://higherlogicdownload.s3.amazonaws.com/SRAINTERNATIONAL/UploadedImages/167e255a-8759-4a2f-92f6-591d6d8f7afb/Catalyst-pictures/Text-body-images/april2021/Picture_2_Travel.jpeg">
         <style>
             body{
                 background-color:yellow;
